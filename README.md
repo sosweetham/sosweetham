@@ -33,6 +33,8 @@ Open source beat Saver maps client
 </p>
 </div>
 
+## Other stuff!
+
 ![:sosweetham](https://count.getloli.com/@:sosweetham?theme=miku)
 
 [![An image of @sosweetham's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sosweetham)](https://holopin.io/@sosweetham)
