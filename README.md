@@ -24,6 +24,10 @@ A cross platform OpenXR implementation in rust which supports metal on macs, vul
 
 **https://github.com/sosweetham/kenbu**
 Open source beat Saver maps client 
+<img width="800" height="483" alt="ezgif com-cut (1)" src="https://github.com/user-attachments/assets/4d81653e-180e-4ee3-b26e-b5f374828bc8" />
+
+
+
 <video width="1920" height="1080" alt="kenbu gameplay" src="https://cdn.discordapp.com/attachments/1579758932962971729/1580053153796071474/2026-12-09_08-02-46.mp4?ex=6b2c87ab&is=6b2b362b&hm=cb643eb8bd1b24304d8cfcbb6f16119e47fb614f77b1b433f410039915cce631&" />
 
 </p>
