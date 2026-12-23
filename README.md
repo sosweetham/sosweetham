@@ -28,7 +28,7 @@ Open source beat Saver maps client
 
 
 
-<video width="1920" height="1080" alt="kenbu gameplay" src="https://cdn.discordapp.com/attachments/1579758932962971729/1580053153796071474/2026-12-09_08-02-46.mp4?ex=6b2c87ab&is=6b2b362b&hm=cb643eb8bd1b24304d8cfcbb6f16119e47fb614f77b1b433f410039915cce631&" />
+<a alt="kenbu gameplay" href="https://cdn.discordapp.com/attachments/1579758932962971729/1580053153796071474/2026-12-09_08-02-46.mp4?ex=6b2c87ab&is=6b2b362b&hm=cb643eb8bd1b24304d8cfcbb6f16119e47fb614f77b1b433f410039915cce631&"> view gameplay video and openloop functioning here</a>
 
 </p>
 </div>
