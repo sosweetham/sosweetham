@@ -2,9 +2,30 @@
 <div>
 <p align=left>
   
-- 👀 I’m interested in indie dev & decentralized systems
-- 🌱 I’m currently learning rust
-  
+- 👀 I’m interested in indie dev & decentralized systems & ai 
+- 🌱 I develop for the web
+- 🏗️ I am framework and language agnostic
+- 🫂 Tauri working group ~~guinea pig (insider)
+
+## My most recent projects
+**https://github.com/sloppy-sh/sloppy**
+A knowledge-base platform for human teams and agentic fleets to share context! 
+
+<img width="1709" height="1129" alt="image" src="https://github.com/user-attachments/assets/08bfbe50-a78d-459b-9542-9bbf6d538385" />
+<img width="1712" height="1126" alt="image" src="https://github.com/user-attachments/assets/dcae7ebd-ca49-4686-88f8-7d906746eb16" />
+
+
+**https://github.com/sosweetham/openloop**
+A cross platform OpenXR implementation in rust which supports metal on macs, vulkan on windows and mac for VR experiences 
+
+<img width="1025" height="764" alt="image" src="https://github.com/user-attachments/assets/5f6e2fa8-96d5-4385-8775-5626f1f11db6" />
+<img width="1800" height="1169" alt="image" src="https://github.com/user-attachments/assets/1a576d5e-3357-407f-a79f-d5d1eb9b2661" />
+
+
+**https://github.com/sosweetham/kenbu**
+Open source beat Saver maps client 
+<video width="1920" height="1080" alt="kenbu gameplay" src="https://cdn.discordapp.com/attachments/1579758932962971729/1580053153796071474/2026-12-09_08-02-46.mp4?ex=6b2c87ab&is=6b2b362b&hm=cb643eb8bd1b24304d8cfcbb6f16119e47fb614f77b1b433f410039915cce631&" />
+
 </p>
 </div>
 
